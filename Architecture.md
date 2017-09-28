@@ -21,6 +21,8 @@
 * HTTP接入：给内部系统提供HTTP接口
 * WEBSOCKET 接口：给用户提供 WEBSOCKET 接口
 
+<img src="./Architecture.jpg">
+
 ## 第一期任务
 
 不考虑高可用，实现单实例的撮合服务。
